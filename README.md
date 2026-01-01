@@ -40,5 +40,4 @@ Key Security Lessons
 Future Improvements
 - Automate blocking with Fail2Ban
 - Replace FTP with SFTP/SSH
-
-Add IDS monitoring (Snort/Suricata)
+- Add IDS monitoring (Snort/Suricata)
